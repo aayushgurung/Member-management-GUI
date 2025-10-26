@@ -1,0 +1,12 @@
+id,type,firstName,lastName,age,joinDate,baseFee,sessionsPerMonth,feePerSession,spaAccess,premiumServiceFee
+M2dc6211b,REGULAR,"Hari","Neupane",20,2021-03-20,200.00,,,,
+M2ik7590j,PREMIUM,"Puja","Magar",29,2019-10-25,340.00,,,false,0.00
+M3ac8721a,REGULAR,"Aayush","Gurung",24,2020-11-12,220.00,,,,
+M4b3d5a2d,REGULAR,"David","Beckham",55,1990-02-02,1099.00,,,,
+M4bd9823c,PREMIUM,"Sunita","Rai",28,2019-07-05,300.00,,,false,0.00
+M5ce1934d,REGULAR,"Krishna","Thapa",22,2022-01-10,180.00,,,,
+M6df2045e,PREMIUM,"Sabin","Tamang",30,2018-09-22,350.00,,,false,0.00
+M7eg3156f,REGULAR,"Manish","Karki",25,2023-04-18,210.00,,,,
+M8fh4267g,PREMIUM,"Anita","Shrestha",27,2020-02-08,320.00,,,false,0.00
+M9gi5378h,REGULAR,"Ram","Basnet",23,2021-12-15,190.00,,,,
+Md6334e17,REGULAR,"Benjamin","Franklin",20,2002-03-20,199.00,,,,
